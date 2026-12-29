@@ -26,15 +26,12 @@ body:
       description: Что происходит в анимации, примерная длительность, категория.
     validations:
       required: true
-  - type: dropdown
+  - type: input
     id: license
     attributes:
       label: Лицензия / License
-      description: Выберите разрешение, которое вы сознательно предоставляете публике.
-      options:
-        - CC0-1.0
-        - CC-BY-4.0
-        - CC-BY-SA-4.0
+      description: Укажите одну из лицензий осознанно — CC0-1.0, CC-BY-4.0 или CC-BY-SA-4.0. Сверьте с пакетом из Anim Studio.
+      placeholder: Выберите лицензию и впишите её обозначение
     validations:
       required: true
   - type: input
