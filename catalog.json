@@ -1,4 +1,22 @@
 {
   "schemaVersion": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": "anim-studio-scene-demo",
+      "title": "Тестовая сцена: жест и поворот головы",
+      "description": "Демонстрационная VRMA из конструктора сцен Anim Studio: две оригинальные синтетические тестовые анимации, плавный переход и сохранение позы руки. 5,6 секунды.",
+      "author": "Anim Studio / Taill — демонстрация",
+      "license": "CC-BY-4.0",
+      "file": "animations/anim-studio-scene-demo/animation.vrma",
+      "sha256": "4eefd7b2a7d76553ceb5558a91d6f2f3f4fb0e1e06c63489799042f863370de2",
+      "size": 188704,
+      "duration": 5.6,
+      "tags": [
+        "тест",
+        "сцена",
+        "жест"
+      ],
+      "sourceUrl": "https://github.com/FluffyTaill/astra-anim-studio"
+    }
+  ]
 }
