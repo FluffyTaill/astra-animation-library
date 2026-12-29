@@ -1,0 +1,62 @@
+name: Поделиться анимацией / Share an animation
+description: Добровольная публикация VRMA с указанием авторства и лицензии
+title: "[Animation] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Заявка публичная. Загружайте только свои работы или работы, на распространение которых у вас есть разрешение. Не публикуйте личные данные и VRM-модели. Каталог бесплатный; права остаются у автора по выбранной лицензии.
+  - type: input
+    id: title
+    attributes:
+      label: Название / Title
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Автор / Author
+      description: Публичный псевдоним или имя, которое будет видно в каталоге.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание и теги / Description and tags
+      description: Что происходит в анимации, примерная длительность, категория.
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: Лицензия / License
+      description: Выберите разрешение, которое вы сознательно предоставляете публике.
+      options:
+        - CC0-1.0
+        - CC-BY-4.0
+        - CC-BY-SA-4.0
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Исходный автор и ссылка / Original source (optional)
+      description: Если переработка, укажите оригинал и прежнее авторство в описании.
+  - type: textarea
+    id: file
+    attributes:
+      label: Файл / File
+      description: Приложите ZIP с одним VRMA и сведениями об авторстве или публичную ссылку. Не прикладывайте VRM-аватар.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Подтверждение / Consent
+      options:
+        - label: Я вправе распространять этот файл под выбранной лицензией и указал(а) исходных авторов.
+          required: true
+        - label: Добровольно разрешаю публичную публикацию файла, указанного авторства и описания после проверки модератором.
+          required: true
+        - label: Понимаю, что уже выданные права по выбранной лицензии и скачанные копии не отзываются удалением из каталога.
+          required: true
