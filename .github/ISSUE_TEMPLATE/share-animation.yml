@@ -1,5 +1,5 @@
-name: Поделиться анимацией / Share an animation
-description: Добровольная публикация VRMA с указанием авторства и лицензии
+name: Поделиться анимацией или набором / Share an animation or pack
+description: Добровольная публикация одной или нескольких VRMA с указанием авторства и лицензии
 title: "[Animation] "
 body:
   - type: markdown
@@ -9,14 +9,14 @@ body:
   - type: input
     id: title
     attributes:
-      label: Название / Title
+      label: Название анимации или коллекции / Title
     validations:
       required: true
   - type: input
     id: author
     attributes:
-      label: Автор / Author
-      description: Публичный псевдоним или имя, которое будет видно в каталоге.
+      label: Автор или авторы / Author(s)
+      description: Укажите публичные псевдонимы. Для коллекции сведения о каждом авторе — в manifest.json пакета.
     validations:
       required: true
   - type: textarea
@@ -29,8 +29,8 @@ body:
   - type: input
     id: license
     attributes:
-      label: Лицензия / License
-      description: Укажите одну из лицензий осознанно — CC0-1.0, CC-BY-4.0 или CC-BY-SA-4.0. Сверьте с пакетом из Anim Studio.
+      label: Лицензия или лицензии / License(s)
+      description: Укажите CC0-1.0, CC-BY-4.0 или CC-BY-SA-4.0. Для коллекции перечислите лицензии каждого клипа по manifest.json.
       placeholder: Выберите лицензию и впишите её обозначение
     validations:
       required: true
@@ -43,7 +43,7 @@ body:
     id: file
     attributes:
       label: Файл / File
-      description: Приложите ZIP с одним VRMA и сведениями об авторстве или публичную ссылку. Не прикладывайте VRM-аватар.
+      description: Приложите ZIP с одной VRMA или коллекцией (до 10 файлов, 20 MiB суммарно) и manifest.json с авторством каждого клипа. Не прикладывайте VRM-аватар.
     validations:
       required: true
   - type: checkboxes
@@ -51,9 +51,9 @@ body:
     attributes:
       label: Подтверждение / Consent
       options:
-        - label: Я вправе распространять этот файл под выбранной лицензией и указал(а) исходных авторов.
+        - label: Я вправе распространять каждый файл под указанной для него лицензией и указал(а) исходных авторов.
           required: true
-        - label: Добровольно разрешаю публичную публикацию файла, указанного авторства и описания после проверки модератором.
+        - label: Добровольно разрешаю публичную публикацию выбранных файлов, указанного авторства и описаний после проверки каждого клипа модератором.
           required: true
         - label: Понимаю, что уже выданные права по выбранной лицензии и скачанные копии не отзываются удалением из каталога.
           required: true
