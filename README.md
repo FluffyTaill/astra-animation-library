@@ -1,25 +1,29 @@
-# Astra Animation Library · Библиотека анимаций
+# Библиотека анимаций Astra
 
-Место для работ сообщества Anim Studio: анимации VRMA, которыми их авторы **сами захотели поделиться**. Библиотека бесплатна для просмотра и скачивания; для этого аккаунт GitHub не нужен.
+Бесплатная коллекция VRMA, которыми их авторы добровольно делятся с сообществом Anim Studio. Для просмотра и скачивания аккаунт GitHub не нужен.
 
-## Найти анимацию / Browse
-- [Каталог (catalog.json)](catalog.json) — машиночитаемый список проверенных работ для Anim Studio.
-- [Работы](animations/) — файлы VRMA и сведения об авторстве.
-- [Предложить свою анимацию](https://github.com/FluffyTaill/astra-animation-library/issues/new?template=share-animation.yml) (GitHub account required only to submit).
+- [Найти анимации](animations/) — работы и авторы.
+- [Каталог для Anim Studio](catalog.json) — только одобренные записи.
+- [Поделиться анимацией или набором](https://github.com/FluffyTaill/astra-animation-library/issues/new?template=share-animation.yml) — нужен аккаунт GitHub только для отправки.
 
-Каталог начинается пустым. Редактор ничего не публикует автоматически. Заявки проверяет владелец библиотеки; только одобренные работы добавляются в `catalog.json`.
+## Как поделиться
+1. В Anim Studio выберите одну анимацию или до 10 и нажмите «Поделиться». Укажите публичный псевдоним, название и понятные условия использования каждой работы. Плагин соберёт один ZIP с файлами и паспортом авторства.
+2. Откройте заявку GitHub, прикрепите готовый ZIP и отметьте обязательные подтверждения. Дополнительное описание можно вставить из плагина, но повторять данные паспорта не нужно.
+3. Нажмите Create («Создать»). После проверки модератором одобренные клипы появятся в каталоге. Вложения и заявка публичны сразу на GitHub, а не только после проверки.
 
-## Поделиться
-1. Экспортируйте одну анимацию VRMA или набор до 10 анимаций в Anim Studio (или другом редакторе).
-2. Укажите название, публичный псевдоним или имя автора, описание, лицензию и, если уместно, ссылку на оригинал.
-3. Откройте форму выше. Приложите ZIP с одной анимацией или коллекцией (до 10 VRMA, не более 20 MiB ZIP и в распакованном виде), с паспортом каждого файла; заполните подтверждения.
-4. После проверки авторства, формата и разрешений каждого клипа владелец добавит одобренные файлы в каталог. Коллекции группируются по названию, но авторство и лицензии сохраняются отдельно для каждой анимации. Не присылайте целый VRM-аватар, секреты, личные данные или файлы, права на которые принадлежат другим.
+Принимаются только VRMA и manifest.json (до 10 файлов, до 10 МиБ на VRMA и 20 МиБ на ZIP и его распакованное содержимое). Никаких VRM-моделей, секретов, личных данных и чужих материалов без разрешения. Файл можно также подготовить в другом редакторе и приложить паспорт по [правилам библиотеки](CONTRIBUTING.md).
 
-**Права остаются у автора.** Для каждой работы автор самостоятельно выбирает [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) или [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Публикация предоставляет права по указанной лицензии. Удаление из каталога прекращает дальнейшую выдачу библиотекой, но не отменяет уже выданные права и ранее скачанные копии. Указывайте только публичный псевдоним. 
+## Какие условия выбрать?
+- **С указанием автора** ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru)) — рекомендуемый вариант: можно скачать, использовать, переработать и распространять, указав автора, лицензию и изменения.
+- **С указанием автора и сохранением лицензии** ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ru)) — то же, но распространяемые переработки должны сохранять эту или совместимую лицензию.
+- **Без обязательного указания автора** ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru)) — добровольный отказ от авторских прав в максимально возможной по закону степени. Использование и переработка свободны.
 
-В каталоге описываются авторы анимаций, а не только редактор, которым они пользовались. Претензии к авторству, нарушению прав или запросы на снятие работы можно сообщить через [Issues](https://github.com/FluffyTaill/astra-animation-library/issues).
+Все три допускают коммерческое использование. Автор сам выбирает условия для каждого клипа; исходную лицензию нельзя произвольно менять. В каталоге сохраняются имена авторов, лицензии и источники, если они указаны. Удаление работы не отменяет законно предоставленные ранее права.
 
-[Правила модерации и формат каталога](CONTRIBUTING.md) · [Anim Studio](https://github.com/FluffyTaill/astra-anim-studio)
+## Безопасность и авторство
+Автор заявки отвечает за наличие прав и достоверность сведений. Владелец библиотеки не гарантирует законность присланных материалов; модерация не является юридическим подтверждением авторства. Публикация в каталоге только после ручной проверки. Спорные работы могут быть сняты после жалобы.
 
-## English
-A voluntary curated community library for VRMA animations. Browsing and downloading the public catalog requires no GitHub account. Submitting a work or a collection of up to ten animations (20 MiB total) requires a GitHub account and explicit consent; the maintainer reviews submissions before publication. Each work retains its own author credit and selected CC0, CC BY or CC BY-SA license. No avatar files, private information, unauthorized third-party content or automatic uploads. Removal from the catalog cannot revoke rights already granted under a Creative Commons license. Use the submission form above.
+[Полные правила и порядок жалоб](CONTRIBUTING.md) · [Сообщить о спорной работе](https://github.com/FluffyTaill/astra-animation-library/issues) · [Anim Studio](https://github.com/FluffyTaill/astra-anim-studio)
+
+## English summary
+A voluntary curated community library for VRMA animations. Browsing and downloading requires no GitHub account. Submit one ZIP (up to 10 animations, 20 MiB total) with manifest and explicit rights confirmations; issues and attachments are public immediately, but catalog entries are reviewed before publication. Each clip retains its own author credit and selected CC0, CC BY or CC BY-SA license. The contributor is responsible for rights and accuracy, and review is not a legal verification. See the rules above.
