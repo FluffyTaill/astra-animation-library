@@ -1,14 +1,17 @@
-## Animation submission
+## Публикация работы после модерации
 
-- Title:
-- Author credit:
-- License (CC0-1.0 / CC-BY-4.0 / CC-BY-SA-4.0):
-- Original source and changes:
-- SHA-256 / file size:
-- Submission issue:
+- Название:
+- Автор(ы):
+- Лицензия каждого клипа (CC0-1.0 / CC-BY-4.0 / CC-BY-SA-4.0):
+- Источник и изменения:
+- SHA-256 и размер файла:
+- Ссылка на заявку с подтверждениями автора:
 
-- [ ] I have redistribution rights and have credited all original authors.
-- [ ] I voluntarily agree to public distribution under the chosen license.
-- [ ] I understand that the submitted work and credit will be publicly available.
-- [ ] Added only the VRMA, credits and matching catalog entry; no avatar, secrets, or executables.
-- [ ] For maintainer: review before merging. No automatic publication.
+- [ ] Участник подтвердил наличие прав на каждый клип и достоверность авторства и лицензии.
+- [ ] Участник добровольно разрешил публичную публикацию и подтвердил понимание условий.
+- [ ] Проверены формат, хеш, размер, предпросмотр и метаданные каждого клипа.
+- [ ] Добавлены только VRMA, сведения об авторстве и совпадающая запись каталога. Нет моделей, приватных данных и исполняемых файлов.
+- [ ] Нет необработанных жалоб или сомнений в происхождении.
+- [ ] Модератор ознакомился с [правилами](https://github.com/FluffyTaill/astra-animation-library/blob/main/CONTRIBUTING.md) и одобрил публикацию вручную; автоматического слияния нет.
+
+Модерация не является юридическим подтверждением прав на присланные работы.
